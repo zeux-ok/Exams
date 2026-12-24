@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://examage2027kit.examphotokit.workers.dev/sitemap.xml

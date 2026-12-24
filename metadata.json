@@ -1,0 +1,6 @@
+{
+  "name": "ExamAge2027Kit",
+  "description": "2027 Govt Exam Age Limit, OBC/SC/ST Relaxation & Reverse DOB Calculator. Free, 100% client-side eligibility checker for UPSC, SSC, IBPS, SBI, RRB, WBPSC, NDA & CDS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
